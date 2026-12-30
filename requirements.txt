@@ -1,0 +1,8 @@
+# Python 3.12. For a single lab, see that folder's README.
+-r lab11/requirements.txt
+scipy==1.17.0
+pandas==2.2.3
+pillow>=10
+torch>=2.6,<3
+streamlit>=1.45,<2
+altair>=5,<7

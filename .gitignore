@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+lab06b/results/
+lab07/results/
+lab09/quadcopter_option1*.csv
+lab09/lab_results/
+lab10/*.npz
+lab10/*.zip
+lab10/bldc_speed_offset_results.csv
